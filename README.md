@@ -1,8 +1,8 @@
 # Caio Cosenza
 
-- Olá, eu me chamo Caio Cosenza, tenho, atualmente, 22 anos. Faço Engenharia da Computação na UERJ e trabalho com desevolvimento de aplicativos ou sites.
-- Eu sou desenvolvedor de aplicativos para celulares (Mobile Developer) na [@FilmaEu](https://filmaeu.com.br/)
-- Crio conteudos sobre Mobile no canal do YouTube @icodemobile
-- Amo tecnologia, sou apaixonado por fazer da tecnologia uma solução para a sociedade.
-- Atualmente, utilizo React para web e React Native para aplicativos mobiles, mas estou estudando PHP, Python e automação!
-- Assim como as tecnologias não param de crescer, eu também não paro de enriquecer os meus conhecimentos com programação.
+- Olá! Sou Caio Cosenza, tenho 24 anos e curso Engenharia da Computação na UERJ. Atuo no desenvolvimento de aplicativos mobile e aplicações web escaláveis, focadas em performance e boas práticas de engenharia.
+- Mobile Developer na [@FilmaEu](https://filmaeu.com.br/): Construo interfaces fluidas, modulares e de fácil manutenção para Android e iOS, transformando requisitos de negócio em experiências intuitivas.
+- Criador de conteúdo no YouTube (@icodemobile): Compartilho conhecimento prático e bastidores sobre desenvolvimento mobile.
+- Propósito: Sou movido pelo impacto real da tecnologia e apaixonado por desenvolver soluções que resolvem problemas da sociedade.
+- Stack & Estudos: Trabalho no dia a dia com React e NextJS (Web) e React Native (Mobile), e atualmente expando meu repertório técnico estudando Python e Inteligência Artificial.
+- Mentalidade: Em um ecossistema onde a tecnologia evolui todos os dias, mantenho o aprendizado contínuo como base da minha evolução como engenheiro de software.
